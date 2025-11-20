@@ -1,0 +1,1 @@
+ALTER TABLE "skills" ADD COLUMN "status" "skill_status" DEFAULT 'undetermined' NOT NULL;
